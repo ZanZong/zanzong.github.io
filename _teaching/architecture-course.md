@@ -1,10 +1,9 @@
 ---
 title: "Computer Architecture"
 collection: teaching
-type: "Undergraduate Course (Assistant)"
-permalink: /teaching/2026-spring-teaching-1
-venue: "School of Computer and Communication Engineering"
-date: 2026-03-01
+type: "Undergraduate Course"
+permalink: /teaching/architecture
+venue: "School of Computer and Communication Engineering, 2026-2027 (Spring)"
 location: ""
 ---
 

@@ -2,9 +2,8 @@
 title: "Data Structure"
 collection: teaching
 type: "Undergraduate Course"
-permalink: /teaching/2027-fall-teaching-1
-venue: "School of Computer and Communication Engineering"
-date: 2027-09-01
+permalink: /teaching/data-structure
+venue: "School of Computer and Communication Engineering, 2026 (Fall)"
 location: ""
 ---
 
